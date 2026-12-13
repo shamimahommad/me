@@ -16,10 +16,10 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ lang }) => {
     <section id="skills" className="border-b border-black/10 dark:border-white/10">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col gap-2"
         >
           <span className="font-mono text-xs text-[#2563eb] dark:text-[#3b82f6]">
@@ -43,13 +43,13 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ lang }) => {
             return (
               <motion.div
                 key={group.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, y: 28, scale: 0.95 }}
+                whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true, margin: '-40px' }}
-                transition={{ duration: 0.45, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.5, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
               >
-                <TiltCard maxTilt={6} className="group rounded-2xl">
-                  <div className="flex h-full flex-col justify-between gap-5 rounded-2xl border border-black/10 bg-white p-5 transition-colors group-hover:border-[#2563eb]/40 dark:border-white/10 dark:bg-[#111216] sm:p-6">
+                <TiltCard maxTilt={8} className="group rounded-2xl">
+                  <div className="flex h-full flex-col justify-between gap-5 rounded-2xl border border-black/10 bg-white/80 p-5 backdrop-blur-md transition-colors group-hover:border-[#2563eb]/45 dark:border-white/10 dark:bg-[#111216]/80 sm:p-6">
                     <div className="flex flex-col gap-3">
                       <div className="flex items-center justify-between">
                         <div className="flex items-center gap-2.5">
@@ -71,11 +71,15 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ lang }) => {
                     </div>
 
                     <div className="relative z-20 flex flex-wrap gap-1.5 border-t border-black/10 pt-4 dark:border-white/10">
-                      {group.items.map((item) => (
+                      {group.items.map((item, itemIdx) => (
                         <motion.span
                           key={item}
-                          whileHover={{ y: -2 }}
-                          className="rounded-md border border-black/10 bg-[#fafafa] px-2.5 py-1 font-mono text-xs text-[#111216] transition-colors hover:border-[#2563eb]/50 dark:border-white/10 dark:bg-[#16181d] dark:text-[#e5e7eb]"
+                          initial={{ opacity: 0, scale: 0.88 }}
+                          whileInView={{ opacity: 1, scale: 1 }}
+                          viewport={{ once: true }}
+                          transition={{ delay: 0.05 + itemIdx * 0.025 }}
+                          whileHover={{ y: -2, scale: 1.04 }}
+                          className="rounded-md border border-black/10 bg-[#fafafa]/90 px-2.5 py-1 font-mono text-xs text-[#111216] transition-colors hover:border-[#2563eb]/50 dark:border-white/10 dark:bg-[#16181d]/90 dark:text-[#e5e7eb]"
                         >
                           {item}
                         </motion.span>

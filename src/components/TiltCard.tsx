@@ -16,7 +16,7 @@ interface TiltCardProps {
 export const TiltCard: React.FC<TiltCardProps> = ({
   children,
   className = '',
-  maxTilt = 7,
+  maxTilt = 10,
   glare = true,
 }) => {
   const cardRef = useRef<HTMLDivElement>(null);
@@ -27,13 +27,13 @@ export const TiltCard: React.FC<TiltCardProps> = ({
   const rotateXRaw = useMotionValue(0);
   const rotateYRaw = useMotionValue(0);
 
-  const rotateX = useSpring(rotateXRaw, { stiffness: 260, damping: 24, mass: 0.6 });
-  const rotateY = useSpring(rotateYRaw, { stiffness: 260, damping: 24, mass: 0.6 });
+  const rotateX = useSpring(rotateXRaw, { stiffness: 240, damping: 20, mass: 0.5 });
+  const rotateY = useSpring(rotateYRaw, { stiffness: 240, damping: 20, mass: 0.5 });
 
-  const glareX = useSpring(mouseX, { stiffness: 260, damping: 28 });
-  const glareY = useSpring(mouseY, { stiffness: 260, damping: 28 });
+  const glareX = useSpring(mouseX, { stiffness: 260, damping: 26 });
+  const glareY = useSpring(mouseY, { stiffness: 260, damping: 26 });
 
-  const spotlightBg = useMotionTemplate`radial-gradient(380px circle at calc(${glareX} * 100%) calc(${glareY} * 100%), rgba(59, 130, 246, 0.14), transparent 70%)`;
+  const spotlightBg = useMotionTemplate`radial-gradient(420px circle at calc(${glareX} * 100%) calc(${glareY} * 100%), rgba(59, 130, 246, 0.22), rgba(16, 185, 129, 0.08) 38%, transparent 72%)`;
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     const el = cardRef.current;
@@ -57,7 +57,7 @@ export const TiltCard: React.FC<TiltCardProps> = ({
   };
 
   return (
-    <div style={{ perspective: 1100 }} className="h-full">
+    <div style={{ perspective: 1000 }} className="h-full">
       <motion.div
         ref={cardRef}
         onMouseMove={handleMouseMove}
@@ -67,8 +67,8 @@ export const TiltCard: React.FC<TiltCardProps> = ({
           rotateY,
           transformStyle: 'preserve-3d',
         }}
-        whileHover={{ scale: 1.012 }}
-        transition={{ duration: 0.2 }}
+        whileHover={{ y: -4, scale: 1.018 }}
+        transition={{ duration: 0.22 }}
         className={`relative h-full will-change-transform ${className}`}
       >
         {glare && (

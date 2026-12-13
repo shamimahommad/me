@@ -33,10 +33,10 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
     <section id="projects" className="border-b border-black/10 dark:border-white/10">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col justify-between gap-6 md:flex-row md:items-end"
         >
           <div className="flex flex-col gap-2">
@@ -59,7 +59,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
           <div
             role="tablist"
             aria-label="Filter projects by category"
-            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-black/10 bg-white p-1 dark:border-white/10 dark:bg-[#111216]"
+            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-black/10 bg-white/80 p-1 backdrop-blur-md dark:border-white/10 dark:bg-[#111216]/80"
           >
             {CATEGORIES.map((cat) => {
               const isActive = activeCategory === cat.id;
@@ -104,20 +104,20 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
                 <motion.div
                   layout
                   key={project.id}
-                  initial={{ opacity: 0, y: 20, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.94 }}
+                  initial={{ opacity: 0, y: 28, scale: 0.94 }}
+                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                  viewport={{ once: true, margin: '-30px' }}
+                  exit={{ opacity: 0, scale: 0.92 }}
                   transition={{
-                    duration: 0.35,
-                    delay: idx * 0.04,
+                    duration: 0.45,
+                    delay: idx * 0.05,
                     ease: [0.22, 1, 0.36, 1],
                   }}
                   className={colSpanClass}
                 >
-                  <TiltCard maxTilt={7} className="group rounded-2xl">
-                    <article className="flex h-full flex-col justify-between gap-5 rounded-2xl border border-black/10 bg-white p-5 transition-colors group-hover:border-[#2563eb]/45 dark:border-white/10 dark:bg-[#111216] dark:group-hover:border-[#3b82f6]/45 sm:p-6">
+                  <TiltCard maxTilt={9} className="group rounded-2xl">
+                    <article className="flex h-full flex-col justify-between gap-5 rounded-2xl border border-black/10 bg-white/80 p-5 backdrop-blur-md transition-colors group-hover:border-[#2563eb]/50 dark:border-white/10 dark:bg-[#111216]/80 dark:group-hover:border-[#3b82f6]/50 sm:p-6">
                       <div className="flex flex-col gap-4">
-                        {/* Top metadata row */}
                         <div className="flex items-center justify-between gap-2">
                           <div className="flex items-center gap-2.5">
                             <span className="font-mono text-xs tabular-nums text-[#525866] dark:text-[#9ca3af]">
@@ -135,7 +135,6 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
                           </span>
                         </div>
 
-                        {/* Title & subtitle */}
                         <div className="flex flex-col gap-1.5">
                           <h3 className="text-lg font-semibold tracking-tight text-[#111216] dark:text-[#f3f4f6]">
                             {project.name}
@@ -145,14 +144,12 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
                           </p>
                         </div>
 
-                        {/* Solution description */}
                         <p className="line-clamp-3 text-sm leading-relaxed text-[#525866] dark:text-[#9ca3af]">
                           {project.solution[lang]}
                         </p>
 
-                        {/* Metrics strip for featured wide cards */}
                         {isHeroSpan && (
-                          <div className="grid grid-cols-3 gap-2 rounded-xl border border-black/10 bg-[#fafafa] p-3 dark:border-white/10 dark:bg-[#16181d]">
+                          <div className="grid grid-cols-3 gap-2 rounded-xl border border-black/10 bg-[#fafafa]/80 p-3 dark:border-white/10 dark:bg-[#16181d]/80">
                             {project.metrics.map((metric) => (
                               <div key={metric.value} className="flex flex-col gap-0.5">
                                 <span className="font-mono text-xs font-semibold tabular-nums text-[#111216] dark:text-[#f3f4f6]">
@@ -167,13 +164,12 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
                         )}
                       </div>
 
-                      {/* Footer: stack & actions */}
                       <div className="relative z-20 flex flex-col gap-4 border-t border-black/10 pt-4 dark:border-white/10">
                         <div className="flex flex-wrap gap-1.5">
                           {project.techStack.slice(0, isHeroSpan ? 6 : 4).map((tech) => (
                             <span
                               key={tech}
-                              className="rounded-md border border-black/10 bg-[#fafafa] px-2 py-0.5 font-mono text-[11px] text-[#525866] dark:border-white/10 dark:bg-[#16181d] dark:text-[#9ca3af]"
+                              className="rounded-md border border-black/10 bg-[#fafafa]/90 px-2 py-0.5 font-mono text-[11px] text-[#525866] dark:border-white/10 dark:bg-[#16181d]/90 dark:text-[#9ca3af]"
                             >
                               {tech}
                             </span>

@@ -48,15 +48,15 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
   };
 
   return (
-    <section id="contact" className="bg-[#fafafa] dark:bg-[#0a0b0d]">
+    <section id="contact" className="relative">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Left column: Direct Channels & Socials */}
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
-            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col justify-between gap-8 lg:col-span-5"
           >
             <div className="flex flex-col gap-3">
@@ -76,10 +76,9 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
             </div>
 
             <div className="flex flex-col gap-3">
-              {/* Email card */}
               <motion.div
                 whileHover={{ y: -2 }}
-                className="flex items-center justify-between gap-3 rounded-xl border border-black/10 bg-white p-4 transition-colors hover:border-[#2563eb]/40 dark:border-white/10 dark:bg-[#111216]"
+                className="flex items-center justify-between gap-3 rounded-xl border border-black/10 bg-white/80 p-4 backdrop-blur-md transition-colors hover:border-[#2563eb]/45 dark:border-white/10 dark:bg-[#111216]/80"
               >
                 <div className="flex items-center gap-3 overflow-hidden">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-black/10 bg-[#fafafa] text-[#525866] dark:border-white/10 dark:bg-[#16181d] dark:text-[#9ca3af]">
@@ -110,10 +109,9 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                 </motion.button>
               </motion.div>
 
-              {/* Phone / WhatsApp card */}
               <motion.div
                 whileHover={{ y: -2 }}
-                className="flex items-center justify-between gap-3 rounded-xl border border-black/10 bg-white p-4 transition-colors hover:border-[#2563eb]/40 dark:border-white/10 dark:bg-[#111216]"
+                className="flex items-center justify-between gap-3 rounded-xl border border-black/10 bg-white/80 p-4 backdrop-blur-md transition-colors hover:border-[#2563eb]/45 dark:border-white/10 dark:bg-[#111216]/80"
               >
                 <div className="flex items-center gap-3 overflow-hidden">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-black/10 bg-[#fafafa] text-[#525866] dark:border-white/10 dark:bg-[#16181d] dark:text-[#9ca3af]">
@@ -149,7 +147,6 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
               </motion.div>
             </div>
 
-            {/* Social profiles */}
             <div className="flex flex-col gap-2.5">
               <span className="font-mono text-xs text-[#525866] dark:text-[#9ca3af]">
                 {lang === 'en' ? 'Verified Profiles' : 'ভেরিফায়েড প্রোফাইলসমূহ'}
@@ -162,7 +159,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                     target="_blank"
                     rel="noreferrer"
                     whileHover={{ y: -2 }}
-                    className="inline-flex items-center gap-1 rounded-lg border border-black/10 bg-white px-3 py-1.5 text-xs text-[#111216] transition-colors hover:border-[#2563eb] dark:border-white/10 dark:bg-[#111216] dark:text-[#e5e7eb] dark:hover:border-[#3b82f6]"
+                    className="inline-flex items-center gap-1 rounded-lg border border-black/10 bg-white/80 px-3 py-1.5 text-xs text-[#111216] backdrop-blur-md transition-colors hover:border-[#2563eb] dark:border-white/10 dark:bg-[#111216]/80 dark:text-[#e5e7eb] dark:hover:border-[#3b82f6]"
                   >
                     <span>{soc.label}</span>
                     <ArrowUpRight size={13} strokeWidth={1.5} className="text-[#525866] dark:text-[#9ca3af]" />
@@ -174,15 +171,15 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
 
           {/* Right column: Instant Message Composer */}
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
-            transition={{ duration: 0.45, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.5, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-7"
           >
             <form
               onSubmit={handleEmailSubmit}
-              className="flex flex-col gap-4 rounded-2xl border border-black/10 bg-white p-5 dark:border-white/10 dark:bg-[#111216] sm:p-6"
+              className="flex flex-col gap-4 rounded-2xl border border-black/10 bg-white/80 p-5 backdrop-blur-md dark:border-white/10 dark:bg-[#111216]/80 sm:p-6"
             >
               <div className="flex items-center justify-between border-b border-black/10 pb-3 dark:border-white/10">
                 <h3 className="text-sm font-semibold text-[#111216] dark:text-[#f3f4f6]">
@@ -208,7 +205,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                     value={senderName}
                     onChange={(e) => setSenderName(e.target.value)}
                     placeholder={lang === 'en' ? 'e.g. Tariq Rahman' : 'যেমন: তারিক রহমান'}
-                    className="h-10 rounded-lg border border-black/10 bg-[#fafafa] px-3 text-sm text-[#111216] outline-none transition-colors focus:border-[#2563eb] dark:border-white/10 dark:bg-[#16181d] dark:text-[#f3f4f6] dark:focus:border-[#3b82f6]"
+                    className="h-10 rounded-lg border border-black/10 bg-[#fafafa]/90 px-3 text-sm text-[#111216] outline-none transition-colors focus:border-[#2563eb] dark:border-white/10 dark:bg-[#16181d]/90 dark:text-[#f3f4f6] dark:focus:border-[#3b82f6]"
                   />
                 </div>
 
@@ -229,7 +226,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                         ? 'e.g. Senior Full-Stack Role / ISP SaaS'
                         : 'যেমন: সিনিয়র ডেভেলপার রোল / SaaS প্রজেক্ট'
                     }
-                    className="h-10 rounded-lg border border-black/10 bg-[#fafafa] px-3 text-sm text-[#111216] outline-none transition-colors focus:border-[#2563eb] dark:border-white/10 dark:bg-[#16181d] dark:text-[#f3f4f6] dark:focus:border-[#3b82f6]"
+                    className="h-10 rounded-lg border border-black/10 bg-[#fafafa]/90 px-3 text-sm text-[#111216] outline-none transition-colors focus:border-[#2563eb] dark:border-white/10 dark:bg-[#16181d]/90 dark:text-[#f3f4f6] dark:focus:border-[#3b82f6]"
                   />
                 </div>
               </div>
@@ -252,16 +249,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                       ? 'Share role details, architecture goals, or timeline...'
                       : 'চাকরির রোল, প্রজেক্টের বিবরণ বা সময়সীমা লিখুন...'
                   }
-                  className="rounded-lg border border-black/10 bg-[#fafafa] p-3 text-sm text-[#111216] outline-none transition-colors focus:border-[#2563eb] dark:border-white/10 dark:bg-[#16181d] dark:text-[#f3f4f6] dark:focus:border-[#3b82f6]"
+                  className="rounded-lg border border-black/10 bg-[#fafafa]/90 p-3 text-sm text-[#111216] outline-none transition-colors focus:border-[#2563eb] dark:border-white/10 dark:bg-[#16181d]/90 dark:text-[#f3f4f6] dark:focus:border-[#3b82f6]"
                 />
               </div>
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <motion.button
                   type="submit"
-                  whileHover={{ y: -1 }}
-                  whileTap={{ scale: 0.97 }}
-                  className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#111216] px-4 text-xs font-medium text-white transition-colors hover:bg-[#272b34] dark:bg-[#f3f4f6] dark:text-[#0a0b0d] dark:hover:bg-white"
+                  whileHover={{ y: -2, scale: 1.01 }}
+                  whileTap={{ scale: 0.96 }}
+                  className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#2563eb] px-4 text-xs font-medium text-white transition-colors hover:bg-[#1d4ed8]"
                 >
                   <Send size={15} strokeWidth={1.5} />
                   <span>{lang === 'en' ? 'Send via Email' : 'ইমেইলে পাঠান'}</span>
@@ -269,8 +266,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
 
                 <motion.button
                   type="button"
-                  whileHover={{ y: -1 }}
-                  whileTap={{ scale: 0.97 }}
+                  whileHover={{ y: -2, scale: 1.01 }}
+                  whileTap={{ scale: 0.96 }}
                   onClick={handleWhatsAppSend}
                   className="inline-flex h-10 items-center gap-2 rounded-lg border border-black/10 bg-[#fafafa] px-4 text-xs font-medium text-[#111216] transition-colors hover:border-[#10b981] hover:text-[#10b981] dark:border-white/10 dark:bg-[#16181d] dark:text-[#f3f4f6]"
                 >
@@ -284,7 +281,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
       </div>
 
       {/* Footer */}
-      <footer className="border-t border-black/10 dark:border-white/10">
+      <footer className="border-t border-black/10 bg-white/60 backdrop-blur-md dark:border-white/10 dark:bg-[#0a0b0d]/70">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-4 py-6 text-xs text-[#525866] dark:text-[#9ca3af] sm:flex-row sm:items-center sm:px-6">
           <span>
             © {new Date().getFullYear()} {PROFILE.name} ({PROFILE.domain})

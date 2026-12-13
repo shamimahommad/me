@@ -14,10 +14,10 @@ export const VenturesSection: React.FC<VenturesSectionProps> = ({ lang }) => {
     <section id="ventures" className="border-b border-black/10 dark:border-white/10">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col gap-2"
         >
           <span className="font-mono text-xs text-[#2563eb] dark:text-[#3b82f6]">
@@ -40,13 +40,13 @@ export const VenturesSection: React.FC<VenturesSectionProps> = ({ lang }) => {
           {VENTURES.map((venture, idx) => (
             <motion.div
               key={venture.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, y: 28, scale: 0.95 }}
+              whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.45, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.5, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
             >
-              <TiltCard maxTilt={6} className="group rounded-2xl">
-                <div className="flex h-full flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white p-5 transition-colors group-hover:border-[#2563eb]/40 dark:border-white/10 dark:bg-[#111216] sm:p-6">
+              <TiltCard maxTilt={8} className="group rounded-2xl">
+                <div className="flex h-full flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/80 p-5 backdrop-blur-md transition-colors group-hover:border-[#2563eb]/45 dark:border-white/10 dark:bg-[#111216]/80 sm:p-6">
                   <div className="flex flex-col gap-3">
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-2.5">
@@ -110,14 +110,14 @@ export const VenturesSection: React.FC<VenturesSectionProps> = ({ lang }) => {
 
         {/* Secondary Creator & Google Verification Spotlight */}
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0, y: 24, scale: 0.96 }}
+          whileInView={{ opacity: 1, y: 0, scale: 1 }}
           viewport={{ once: true, margin: '-40px' }}
-          transition={{ duration: 0.45, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.5, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6"
         >
-          <TiltCard maxTilt={4} className="group rounded-2xl">
-            <div className="flex flex-col justify-between gap-6 rounded-2xl border border-black/10 bg-white p-5 transition-colors group-hover:border-[#2563eb]/40 dark:border-white/10 dark:bg-[#111216] sm:flex-row sm:items-center sm:p-6">
+          <TiltCard maxTilt={5} className="group rounded-2xl">
+            <div className="flex flex-col justify-between gap-6 rounded-2xl border border-black/10 bg-white/80 p-5 backdrop-blur-md transition-colors group-hover:border-[#2563eb]/45 dark:border-white/10 dark:bg-[#111216]/80 sm:flex-row sm:items-center sm:p-6">
               <div className="flex items-start gap-3.5">
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-black/10 bg-[#fafafa] text-[#2563eb] dark:border-white/10 dark:bg-[#16181d] dark:text-[#3b82f6]">
                   <Music size={18} strokeWidth={1.5} />

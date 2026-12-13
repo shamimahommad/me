@@ -7,6 +7,7 @@ import { VenturesSection } from './components/VenturesSection';
 import { ContactSection } from './components/ContactSection';
 import { ProjectModal } from './components/ProjectModal';
 import { ResumeModal } from './components/ResumeModal';
+import { GlobalBackdrop3D } from './components/GlobalBackdrop3D';
 import { Lang, ProjectItem } from './types/portfolio';
 
 export function App() {
@@ -29,22 +30,26 @@ export function App() {
   }, [lang]);
 
   return (
-    <div className="min-h-screen bg-[#fafafa] text-[#111216] transition-colors dark:bg-[#0a0b0d] dark:text-[#f3f4f6]">
-      <Navbar
-        lang={lang}
-        onToggleLang={() => setLang((prev) => (prev === 'en' ? 'bn' : 'en'))}
-        theme={theme}
-        onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
-        onOpenResume={() => setResumeOpen(true)}
-      />
+    <div className="relative min-h-screen bg-[#fafafa] text-[#111216] transition-colors dark:bg-[#07080b] dark:text-[#f3f4f6]">
+      <GlobalBackdrop3D />
 
-      <main className="no-print">
-        <Hero lang={lang} onOpenResume={() => setResumeOpen(true)} />
-        <ProjectShowcase lang={lang} onSelectProject={setSelectedProject} />
-        <SkillsSection lang={lang} />
-        <VenturesSection lang={lang} />
-        <ContactSection lang={lang} />
-      </main>
+      <div className="relative z-10">
+        <Navbar
+          lang={lang}
+          onToggleLang={() => setLang((prev) => (prev === 'en' ? 'bn' : 'en'))}
+          theme={theme}
+          onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+          onOpenResume={() => setResumeOpen(true)}
+        />
+
+        <main className="no-print">
+          <Hero lang={lang} onOpenResume={() => setResumeOpen(true)} />
+          <ProjectShowcase lang={lang} onSelectProject={setSelectedProject} />
+          <SkillsSection lang={lang} />
+          <VenturesSection lang={lang} />
+          <ContactSection lang={lang} />
+        </main>
+      </div>
 
       <ProjectModal
         project={selectedProject}
