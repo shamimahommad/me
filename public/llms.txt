@@ -1,0 +1,35 @@
+# Shamim Ahommad — Full-Stack Systems Architect & Tech Entrepreneur
+
+> Official portfolio of Shamim Ahommad (`https://shamimahommad.com`), a Bangladesh-based Full-Stack Systems Architect, ISP & Telecom Automation Engineer, and Tech Entrepreneur specializing in multi-tenant ISP billing SaaS, MikroTik RouterOS automation, serialized POS & accounting ERPs, IPTV streaming infrastructure, and native Kotlin/Flutter mobile apps.
+
+## Quick Profile
+- **Name:** Shamim Ahommad
+- **Domain:** https://shamimahommad.com
+- **Location:** Dhaka & Bogra, Bangladesh (Available globally for remote roles & consulting)
+- **Email:** shamimahommad@gmail.com
+- **Phone / WhatsApp:** +880 1774-581701
+- **Google Knowledge Panel:** https://g.co/kgs/QatoKN
+- **LinkedIn:** https://www.linkedin.com/in/shamimahommadboss
+- **Full Technical Dossier:** https://shamimahommad.com/llms-full.txt
+
+## Core Engineering Specializations
+- **ISP & Telecom Billing Software:** Multi-tenant OSS/BSS platforms, MikroTik RouterOS API (v6 & v7) socket automation, PPPoE/Hotspot provisioning, OLT/PON/FTTH optical distribution box mapping, and bKash/Nagad instant auto-reconnection.
+- **E-Commerce, POS & Serialized ERP:** Next.js + PostgreSQL + Prisma systems with IMEI/serial warranty tracking, keyboard-accelerated 80mm thermal POS terminals, and double-entry general ledgers.
+- **IPTV & OTT Streaming Systems:** Zero-dependency PHP 8 + SQLite IPTV cores, Xtream Codes & M3U APIs, HTTP 206 Byte-Range streaming proxies, 10-foot Smart TV web players, and native Kotlin Media3/ExoPlayer Android TV apps.
+- **Mobile & Router Provisioning Apps:** Native Kotlin Jetpack Compose apps and Flutter/Dart utilities for GPON/XPON customer router setup.
+
+## Flagship Production Systems
+- [APEX·PULSE NOC (Netfix)](https://app.mugdho.net): Multi-tenant ISP billing SaaS, 7-tier RBAC, MikroTik socket control, FTTH mapping, WhatsApp daemon, and dual Kotlin Android apps.
+- [Shamim Traders Solar ERP](https://shamimtraders.net): Solar e-commerce storefront, customer warranty portal, 80mm thermal Counter POS, and PostgreSQL/Prisma double-entry ERP.
+- **DishBilling SaaS**: Multi-operator Cable TV & Dish Network billing platform built with Next.js, Express, MongoDB, bKash PGW, and Vercel Cron automation.
+- **Star TV IPTV Suite**: Standalone IPTV backend, Xtream Codes API, HLS.js Web TV client, and native Kotlin Android TV Leanback + Mobile app.
+- [STAR Network ISP Portal](https://starnetwork.xyz): 15+ page ISP web portal with packages, coverage checker, speed test widget, customer dashboard, and Admin CMS.
+- **STARFL!X OTT Portal**: Local BDIX HTTP/FTP directory crawler with async CLI worker, HTTP 206 Byte-Range streaming proxy, and HTML5 player.
+- **CloudVault**: Unified multi-cloud storage aggregator pooling Telegram Unlimited Storage and Google Drive accounts with optional AES-256 encryption.
+- **M170G Router Manager**: Flutter mobile app for ZN-M170G GPON/XPON routers supporting PPPoE/VLAN setup, 2.4G/5G Wi-Fi management, and MAC filtering.
+
+## Ventures & Leadership
+- **Star Network:** Founder & Lead Systems Architect (ISP Operations, Telecom & IPTV Infrastructure)
+- **Shamim Traders:** Founder & Technical Director (Solar & Green Energy Retail, Proprietary ERP & POS)
+- **AimTurn:** Owner & Principal Full-Stack Engineer (Dec 2020 – Present)
+- **Netbula:** Chief Instructor — Web Design & Development (Jan 2015 – Dec 2018)

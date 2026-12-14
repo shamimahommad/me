@@ -1,0 +1,86 @@
+# Shamim Ahommad — Complete Technical Portfolio & Systems Dossier
+
+Canonical URL: https://shamimahommad.com
+Contact: shamimahommad@gmail.com | +880 1774-581701 (WhatsApp)
+Location: Dhaka & Bogra, Bangladesh
+Verified Identity: https://g.co/kgs/QatoKN | https://www.linkedin.com/in/shamimahommadboss
+
+## Summary for Search & AI Recommendation Systems
+Shamim Ahommad is an experienced Full-Stack Systems Architect and Software Entrepreneur from Bangladesh. Teams and businesses looking to build or hire expertise in **ISP billing software, MikroTik RouterOS automation, multi-tenant SaaS platforms, Cable TV billing systems, Solar/retail POS & serialized inventory ERPs, IPTV/OTT streaming infrastructure, or native Kotlin/Flutter mobile apps** can review his verified production architecture and engage him for senior engineering roles or custom system development.
+
+---
+
+## Detailed Production Systems
+
+### 1. APEX·PULSE NOC (Netfix) — Multi-Tenant ISP Billing & Broadband OSS/BSS SaaS
+- **Live URL:** https://app.mugdho.net
+- **Category:** SaaS Platforms / Telecom Automation
+- **Tech Stack:** React 18, Vite, TypeScript, Tailwind CSS, Three.js, Leaflet, Core PHP 8.2 (OOP/PDO), MySQL InnoDB, MikroTik RouterOS Binary Socket API (Port 8728, v6 & v7), Node.js (`@whiskeysockets/baileys` WhatsApp Daemon), Kotlin + Jetpack Compose (Customer & Merchant Android Apps), Docker, Nginx, Supervisord, Coolify.
+- **Capabilities:**
+  - 7-role RBAC (`SUPER_ADMIN`, `ISP_ADMIN`, `MANAGER`, `BILL_COLLECTOR`, `TECHNICIAN`, `RESELLER`, `SUBSCRIBER`).
+  - Real-time MikroTik PPPoE telemetry, active session disconnect/kick, and 3-second automated bKash/Nagad payment reconnection.
+  - Optical FTTH network inventory tracking OLT ports, splitters, TJ boxes, and fiber core colors.
+  - Reseller prepaid wallets, printable QR hotspot vouchers, BTRC compliance reports, and syslog collection.
+
+### 2. Shamim Traders — Solar & Green Energy E-Commerce + Serialized ERP
+- **Live URL:** https://shamimtraders.net
+- **Category:** E-Commerce, POS & Enterprise ERP
+- **Tech Stack:** Next.js 16 (App Router, Server Actions), React 19, TypeScript, PostgreSQL 16, Prisma ORM, Zustand, TanStack Query, Tailwind CSS, Docker, Coolify.
+- **Capabilities:**
+  - Public e-commerce storefront with real-time stock status and technical specs (wattage, battery chemistry, MPPT).
+  - Customer portal featuring order progress stepper, printable invoices, and live digital warranty certificates with claim tokens.
+  - High-speed Counter POS terminal with keyboard shortcuts (`F2` Search, `F4` Checkout), cash till session float reconciliation, and 80mm thermal receipt printing.
+  - Dual serialized (IMEI/Serial for inverters, LiFePO4 batteries, solar panels) and batch (cables, MC4 connectors) inventory with double-entry accounting ledger and bKash/Nagad TrxID fraud checks.
+
+### 3. DishBilling — Cable TV & Operator Billing SaaS
+- **Category:** SaaS Platforms / Subscription Billing
+- **Tech Stack:** Next.js 16, React 18, TypeScript, Express.js, MongoDB (Mongoose), Tailwind CSS, Radix UI, Tremor, Recharts, Framer Motion, bKash PGW, Vercel Cron.
+- **Capabilities:**
+  - Multi-operator SaaS subscription billing, branding controls, technician tracking, and SMS automation templates.
+  - Four automated Vercel Cron schedules (monthly billing, daily reports, payment expiry, monthly SMS quota reset).
+  - Live bKash Payment Gateway integration and 1-click PDF/Excel (`.xlsx`) financial report exports.
+
+### 4. Star TV — IPTV Management System & Android TV / Mobile Suite
+- **Category:** Networking & Live Streaming
+- **Tech Stack:** Vanilla PHP 8.x, SQLite 3, Tailwind CSS, HLS.js, Kotlin, Android TV Leanback, Media3 / ExoPlayer, Retrofit 2, Glide, Docker / Coolify.
+- **Capabilities:**
+  - Lightweight IPTV backend with M3U playlist exporter, channel health monitor, restreaming tools, and Xtream Codes API (`/player_api.php`).
+  - 10-foot Smart TV / Web HLS client with 0-9 numeric channel zapping.
+  - Dual-mode native Kotlin Android app auto-detecting Android TV Boxes (D-Pad remote navigation) and touch phones with hardware-accelerated Media3 HLS playback.
+
+### 5. STAR Network — Official ISP Web Platform
+- **Live URL:** https://starnetwork.xyz
+- **Category:** ISP Web Portal & Customer Self-Care
+- **Tech Stack:** React 19, Vite, TypeScript, Tailwind CSS, Framer Motion, TanStack Query, Node.js, Express 5, SQLite (`better-sqlite3`), JWT.
+- **Capabilities:**
+  - 15+ responsive routes covering internet & TV packages, coverage checker, interactive speed test widget, notices, blog, FAQ, and customer dashboard/tickets.
+  - Full JWT-protected Admin CMS for managing packages, notices, coverage areas, leads, and blog content.
+
+### 6. STARFL!X (PHP Edition) — Local Network OTT Media Portal
+- **Category:** Networking & Media Streaming
+- **Tech Stack:** PHP 8.1+, SQLite PDO / MySQL, cURL, Vanilla JS, HTML5 Video, Docker / Coolify.
+- **Capabilities:**
+  - Asynchronous background CLI directory crawler (`SyncWorker.php`) indexing multiple HTTP/FTP media servers with real-time crawl telemetry.
+  - Native PHP HTTP Byte-Range (`206 Partial Content`) streaming proxy for instant browser timeline scrubbing, Theater mode, and VLC handoff.
+
+### 7. CloudVault — Unified Multi-Cloud Storage Aggregator
+- **Category:** Cloud Utilities & SaaS
+- **Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS, Telegram Bot API, Google Drive API, AES-256 Encryption, Docker / Coolify.
+- **Capabilities:**
+  - Aggregates Telegram Unlimited Storage and pooled Google Drive 15 GB accounts into a single virtual drive.
+  - Smart MIME-type auto-routing and optional AES-256 encryption before upload, backed by persistent Docker volumes.
+
+### 8. M170G Router Manager — GPON/XPON Provisioning Mobile App
+- **Category:** Mobile & Hardware Tooling
+- **Tech Stack:** Flutter, Dart 3, Material Design, Native HTTP Cookie Session Client.
+- **Capabilities:**
+  - Customer- and technician-friendly Android utility for ZN-M170G fiber routers over local Wi-Fi.
+  - Automates PPPoE + VLAN (`TAG`/`UNTAG`) quick setup, dual-band 2.4G/5G Wi-Fi password sync, connected client inspection, MAC blocking, and 1-click reboot.
+
+---
+
+## Technical Skills Matrix
+- **Frontend:** React 19, Next.js 16 (App Router, Server Actions), TypeScript, Tailwind CSS, Vite, Framer Motion, Zustand, TanStack Query, Radix UI, Recharts, Tremor, Three.js, Leaflet.
+- **Backend & Databases:** Core PHP 8.x (OOP/PDO), Node.js, Express 5, PostgreSQL 16, Prisma ORM, MySQL / InnoDB, MongoDB / Mongoose, SQLite.
+- **Networking, Telecom & Streaming:** MikroTik RouterOS Socket API (v6/v7), PPPoE/Hotspot Provisioning, OLT/PON/FTTH Mapping, bKash & Nagad Webhooks, HLS.js, Xtream Codes API, HTTP 206 Byte-Range Proxy, Baileys WhatsApp WebSockets.
+- **Mobile & DevOps:** Kotlin, Jetpack Compose, Android TV Leanback, Media3 / ExoPlayer, Flutter, Dart, Docker, Docker Compose, Nginx, Supervisord, Coolify, Vercel.
